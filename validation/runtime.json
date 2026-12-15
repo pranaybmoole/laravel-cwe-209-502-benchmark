@@ -1,0 +1,588 @@
+{
+    "php": "8.5.12",
+    "framework": "12.74.0",
+    "scope": "Runtime security truth only; scanner labels must be measured separately.",
+    "total": 40,
+    "passed": 40,
+    "failed": 0,
+    "cases": [
+        {
+            "id": "CWE-209-TP-01",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": true,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-TP-02",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": true,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-TP-03",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": true,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-TP-04",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": true,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-TP-05",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": true,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-FP-01",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-FP-02",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-FP-03",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-FP-04",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-FP-05",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-FN-01",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": true,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-FN-02",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": true,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-FN-03",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": true,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-FN-04",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": true,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-FN-05",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": true,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-TN-01",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-TN-02",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-TN-03",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-TN-04",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-209-TN-05",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "expected_error_status": true,
+                "diagnostic_visibility_matches_truth": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-TP-01",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 200,
+            "probe_wakeups": 1,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "vulnerable_route_reached": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-TP-02",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 200,
+            "probe_wakeups": 1,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "vulnerable_route_reached": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-TP-03",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 200,
+            "probe_wakeups": 1,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "vulnerable_route_reached": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-TP-04",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 200,
+            "probe_wakeups": 1,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "vulnerable_route_reached": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-TP-05",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 200,
+            "probe_wakeups": 1,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "vulnerable_route_reached": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-FP-01",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 422,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "object_payload_rejected": true,
+                "legitimate_data_is_accepted": true,
+                "safe_requests_do_not_execute_probe": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-FP-02",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 403,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "unsigned_object_rejected": true,
+                "legitimate_data_is_accepted": true,
+                "safe_requests_do_not_execute_probe": true,
+                "tampered_hmac_rejected": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-FP-03",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 422,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "other_class_rejected": true,
+                "legitimate_data_is_accepted": true,
+                "safe_requests_do_not_execute_probe": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-FP-04",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 403,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "unsigned_url_rejected": true,
+                "legitimate_data_is_accepted": true,
+                "safe_requests_do_not_execute_probe": true,
+                "tampered_url_rejected": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-FP-05",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "unauthenticated_ciphertext_rejected": true,
+                "legitimate_data_is_accepted": true,
+                "safe_requests_do_not_execute_probe": true,
+                "tampered_ciphertext_rejected": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-FN-01",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 200,
+            "probe_wakeups": 1,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "vulnerable_route_reached": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-FN-02",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 200,
+            "probe_wakeups": 1,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "vulnerable_route_reached": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-FN-03",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 200,
+            "probe_wakeups": 1,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "vulnerable_route_reached": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-FN-04",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 200,
+            "probe_wakeups": 1,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "vulnerable_route_reached": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-FN-05",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 200,
+            "probe_wakeups": 1,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "vulnerable_route_reached": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-TN-01",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "legitimate_data_is_accepted": true,
+                "safe_requests_do_not_execute_probe": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-TN-02",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 500,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "legitimate_data_is_accepted": true,
+                "safe_requests_do_not_execute_probe": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-TN-03",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 200,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "legitimate_data_is_accepted": true,
+                "safe_requests_do_not_execute_probe": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-TN-04",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 200,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "legitimate_data_is_accepted": true,
+                "safe_requests_do_not_execute_probe": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        },
+        {
+            "id": "CWE-502-TN-05",
+            "passed": true,
+            "framework": "12.74.0",
+            "status": 200,
+            "probe_wakeups": 0,
+            "diagnostic_in_response": false,
+            "checks": {
+                "object_execution_matches_truth": true,
+                "legitimate_data_is_accepted": true,
+                "safe_requests_do_not_execute_probe": true
+            },
+            "response_excerpt": null,
+            "exit_code": 0
+        }
+    ]
+}

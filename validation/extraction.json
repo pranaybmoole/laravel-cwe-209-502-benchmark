@@ -1,0 +1,80 @@
+{
+    "status": "SUCCESS",
+    "scanId": "packaged",
+    "baseScanId": null,
+    "outputDir": "work/laravel-facts/laravel-cwe-209-502/packaged/php",
+    "layout": "SOUFFLE_TSV_PER_RELATION",
+    "sourceFileCount": 54,
+    "parsedFileCount": 54,
+    "carriedFileCount": 0,
+    "failedFileCount": 0,
+    "unresolvedCallCount": 5,
+    "totalFactCount": 16699,
+    "schemaHash": "1cb356841a886d2e4b16c1e147d6543d1242d0e072ed390685eda2d6901e5cd7",
+    "elapsedMillis": 3609,
+    "languageLevel": {
+        "value": "8.5",
+        "origin": "composer.json",
+        "composerConstraint": "^8.4.1"
+    },
+    "dependencies": {
+        "origin": "request",
+        "packagesWithCode": 74,
+        "unresolvedPackages": 0,
+        "attributedNamespaces": 0,
+        "typeOrigins": 29
+    },
+    "resolution": {
+        "calls": {
+            "total": 298,
+            "resolved": 293,
+            "ambiguous": 0,
+            "unresolved": 5,
+            "resolvedRate": 0.9832
+        },
+        "unresolvedByReason": {
+            "DYNAMIC": 2,
+            "UNTYPED": 3
+        },
+        "byArea": {
+            "app": {
+                "resolved": 192,
+                "unresolved": 2,
+                "ambiguous": 0
+            },
+            "bootstrap": {
+                "resolved": 6,
+                "unresolved": 0,
+                "ambiguous": 0
+            },
+            "config": {
+                "resolved": 7,
+                "unresolved": 0,
+                "ambiguous": 0
+            },
+            "public": {
+                "resolved": 4,
+                "unresolved": 0,
+                "ambiguous": 0
+            },
+            "resources": {
+                "resolved": 4,
+                "unresolved": 3,
+                "ambiguous": 0
+            },
+            "routes": {
+                "resolved": 80,
+                "unresolved": 0,
+                "ambiguous": 0
+            }
+        }
+    },
+    "parsing": {
+        "legacySyntaxFallback": false,
+        "languageLevel": "8.5",
+        "parsedNormally": 54,
+        "parsedWithCompatibilityWarning": 0,
+        "failed": 0,
+        "compatibilityFiles": []
+    }
+}

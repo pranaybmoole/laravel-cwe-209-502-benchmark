@@ -1,0 +1,44 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+
+Route::any('/cases/cwe-209/tp/01', [\App\Http\Controllers\Cwe209\TP\Case01Controller::class, '__invoke'])->name('CWE-209-TP-01');
+Route::any('/cases/cwe-209/tp/02', [\App\Http\Controllers\Cwe209\TP\Case02Controller::class, '__invoke'])->name('CWE-209-TP-02');
+Route::any('/cases/cwe-209/tp/03', [\App\Http\Controllers\Cwe209\TP\Case03Controller::class, '__invoke'])->name('CWE-209-TP-03');
+Route::any('/cases/cwe-209/tp/04', [\App\Http\Controllers\Cwe209\TP\Case04Controller::class, '__invoke'])->name('CWE-209-TP-04');
+Route::any('/cases/cwe-209/tp/05', [\App\Http\Controllers\Cwe209\TP\Case05Controller::class, '__invoke'])->name('CWE-209-TP-05');
+Route::any('/cases/cwe-209/fp/01', [\App\Http\Controllers\Cwe209\FP\Case01Controller::class, '__invoke'])->name('CWE-209-FP-01');
+Route::any('/cases/cwe-209/fp/02', [\App\Http\Controllers\Cwe209\FP\Case02Controller::class, '__invoke'])->name('CWE-209-FP-02');
+Route::any('/cases/cwe-209/fp/03', [\App\Http\Controllers\Cwe209\FP\Case03Controller::class, '__invoke'])->name('CWE-209-FP-03');
+Route::any('/cases/cwe-209/fp/04', [\App\Http\Controllers\Cwe209\FP\Case04Controller::class, '__invoke'])->name('CWE-209-FP-04');
+Route::any('/cases/cwe-209/fp/05', [\App\Http\Controllers\Cwe209\FP\Case05Controller::class, '__invoke'])->name('CWE-209-FP-05');
+Route::any('/cases/cwe-209/fn/01', [\App\Http\Controllers\Cwe209\FN\Case01Controller::class, '__invoke'])->name('CWE-209-FN-01');
+Route::any('/cases/cwe-209/fn/02', [\App\Http\Controllers\Cwe209\FN\Case02Controller::class, '__invoke'])->name('CWE-209-FN-02');
+Route::any('/cases/cwe-209/fn/03', [\App\Http\Controllers\Cwe209\FN\Case03Controller::class, '__invoke'])->name('CWE-209-FN-03');
+Route::any('/cases/cwe-209/fn/04', [\App\Http\Controllers\Cwe209\FN\Case04Controller::class, '__invoke'])->name('CWE-209-FN-04');
+Route::any('/cases/cwe-209/fn/05', [\App\Http\Controllers\Cwe209\FN\Case05Controller::class, '__invoke'])->name('CWE-209-FN-05');
+Route::any('/cases/cwe-209/tn/01', [\App\Http\Controllers\Cwe209\TN\Case01Controller::class, '__invoke'])->name('CWE-209-TN-01');
+Route::any('/cases/cwe-209/tn/02', [\App\Http\Controllers\Cwe209\TN\Case02Controller::class, '__invoke'])->name('CWE-209-TN-02');
+Route::any('/cases/cwe-209/tn/03', [\App\Http\Controllers\Cwe209\TN\Case03Controller::class, '__invoke'])->name('CWE-209-TN-03');
+Route::any('/cases/cwe-209/tn/04', [\App\Http\Controllers\Cwe209\TN\Case04Controller::class, '__invoke'])->name('CWE-209-TN-04');
+Route::any('/cases/cwe-209/tn/05', [\App\Http\Controllers\Cwe209\TN\Case05Controller::class, '__invoke'])->name('CWE-209-TN-05');
+Route::any('/cases/cwe-502/tp/01', [\App\Http\Controllers\Cwe502\TP\Case01Controller::class, '__invoke'])->name('CWE-502-TP-01');
+Route::any('/cases/cwe-502/tp/02', [\App\Http\Controllers\Cwe502\TP\Case02Controller::class, '__invoke'])->name('CWE-502-TP-02');
+Route::any('/cases/cwe-502/tp/03', [\App\Http\Controllers\Cwe502\TP\Case03Controller::class, '__invoke'])->name('CWE-502-TP-03');
+Route::any('/cases/cwe-502/tp/04', [\App\Http\Controllers\Cwe502\TP\Case04Controller::class, '__invoke'])->name('CWE-502-TP-04');
+Route::any('/cases/cwe-502/tp/05', [\App\Http\Controllers\Cwe502\TP\Case05Controller::class, '__invoke'])->name('CWE-502-TP-05');
+Route::any('/cases/cwe-502/fp/01', [\App\Http\Controllers\Cwe502\FP\Case01Controller::class, '__invoke'])->name('CWE-502-FP-01');
+Route::any('/cases/cwe-502/fp/02', [\App\Http\Controllers\Cwe502\FP\Case02Controller::class, '__invoke'])->name('CWE-502-FP-02');
+Route::any('/cases/cwe-502/fp/03', [\App\Http\Controllers\Cwe502\FP\Case03Controller::class, '__invoke'])->name('CWE-502-FP-03');
+Route::any('/cases/cwe-502/fp/04', [\App\Http\Controllers\Cwe502\FP\Case04Controller::class, '__invoke'])->name('CWE-502-FP-04');
+Route::any('/cases/cwe-502/fp/05', [\App\Http\Controllers\Cwe502\FP\Case05Controller::class, '__invoke'])->name('CWE-502-FP-05');
+Route::any('/cases/cwe-502/fn/01', [\App\Http\Controllers\Cwe502\FN\Case01Controller::class, '__invoke'])->name('CWE-502-FN-01');
+Route::any('/cases/cwe-502/fn/02', [\App\Http\Controllers\Cwe502\FN\Case02Controller::class, '__invoke'])->name('CWE-502-FN-02');
+Route::any('/cases/cwe-502/fn/03', [\App\Http\Controllers\Cwe502\FN\Case03Controller::class, '__invoke'])->name('CWE-502-FN-03');
+Route::any('/cases/cwe-502/fn/04', [\App\Http\Controllers\Cwe502\FN\Case04Controller::class, '__invoke'])->name('CWE-502-FN-04');
+Route::any('/cases/cwe-502/fn/05', [\App\Http\Controllers\Cwe502\FN\Case05Controller::class, '__invoke'])->name('CWE-502-FN-05');
+Route::any('/cases/cwe-502/tn/01', [\App\Http\Controllers\Cwe502\TN\Case01Controller::class, '__invoke'])->name('CWE-502-TN-01');
+Route::any('/cases/cwe-502/tn/02', [\App\Http\Controllers\Cwe502\TN\Case02Controller::class, '__invoke'])->name('CWE-502-TN-02');
+Route::any('/cases/cwe-502/tn/03', [\App\Http\Controllers\Cwe502\TN\Case03Controller::class, '__invoke'])->name('CWE-502-TN-03');
+Route::any('/cases/cwe-502/tn/04', [\App\Http\Controllers\Cwe502\TN\Case04Controller::class, '__invoke'])->name('CWE-502-TN-04');
+Route::any('/cases/cwe-502/tn/05', [\App\Http\Controllers\Cwe502\TN\Case05Controller::class, '__invoke'])->name('CWE-502-TN-05');

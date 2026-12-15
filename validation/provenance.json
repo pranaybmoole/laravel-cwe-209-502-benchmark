@@ -1,0 +1,44 @@
+{
+  "verified_on": "2026-12-15",
+  "runtime_php": "8.5.12",
+  "laravel": "12.74.0",
+  "bundle": "/home/pranay/analyzers/php-dl-rules-bundle",
+  "analyzer": "souffle interpreter, -j 1, php-parent.dl",
+  "extractor": "C:/Users/Pranay/Documents/facts-extractor/PHP-facts-extractor/moole-sast-php-facts-extractor",
+  "vendor_used": "C:/Users/Pranay/Documents/facts-extractor/PHP-targetrepo/laravel-php-rules-benchmark/vendor",
+  "rules_sha256": {
+    "php-parent.dl": "ae2ce9415e26b0bacc885ecfe2d541676b91034e313cb3a7cb56a48acffcb436",
+    "rules/php-error-display.dl": "1a8a030165f88fc571a456ff38d870fe5b53dca6b7b6c61e196328afbbc9d7ef",
+    "rules/php-unsafe-deserialization.dl": "421080dc26aa9f7be31daf7178f552ebf8287aba01fe9ecf7f4dd4d465f78f7b",
+    "rules/php-deserialization-audit.dl": "662cffa038a8357b28f241d3730b48574a5c6718f4dfec004f20ba326bbbcc71"
+  },
+  "security_check": "Runtime checks through the real Laravel HTTP kernel. No destructive gadgets or external network targets.",
+  "scanner_results": {
+    "CWE-209": {
+      "TP": 5,
+      "FP": 5,
+      "FN": 5,
+      "TN": 5
+    },
+    "CWE-502": {
+      "TP": 5,
+      "FP": 5,
+      "FN": 5,
+      "TN": 5
+    }
+  },
+  "baseline_mismatches": [],
+  "commands": {
+    "runtime": "php tools/verify.php --autoload=<matching-installed-vendor>/autoload.php",
+    "extract": "php <extractor>/bin/php-facts-extractor <repo> --vendor <matching-installed-vendor> --output-base <scratch> --output-name laravel-cwe-209-502 --scan-id final --exclude tools/** --exclude validation/**",
+    "analyze": "souffle -j 1 -F <facts>/php -D <scan> <bundle>/php-parent.dl",
+    "score": "python tools/score.py <scan>/finding_detail.csv --output validation/scanner-score.json --check-baseline"
+  },
+  "extractor_sha256": "f19aeb76f4f986fe6d5688089c4ac7974c2c3dbdbc72106f49a15e9af43fe593",
+  "additional_checks": {
+    "php_lint_files": 55,
+    "php_lint_failed": 0,
+    "scorer_checks": "PASS",
+    "composer_manifest_and_lock": "valid; intentional exact-framework-version recommendation only"
+  }
+}

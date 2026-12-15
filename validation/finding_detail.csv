@@ -1,0 +1,23 @@
+php/deserialization-audit	CWE-502	warning	PATTERN	2360	app/Http/Controllers/Cwe502/TP/Case04Controller.php	23	30	23	37	Run-time data is unserialized; use json_decode(), or pass ['allowed_classes' => false] and review the data's origin.
+php/error-display	CWE-209	warning	PATTERN	344	app/Http/Controllers/Cwe209/FP/Case01Controller.php	23	13	23	42	PHP errors are displayed to the user; turn display_errors off in production.
+php/error-display	CWE-209	warning	PATTERN	396	app/Http/Controllers/Cwe209/FP/Case02Controller.php	23	13	23	42	PHP errors are displayed to the user; turn display_errors off in production.
+php/error-display	CWE-209	warning	PATTERN	450	app/Http/Controllers/Cwe209/FP/Case03Controller.php	23	13	23	42	PHP errors are displayed to the user; turn display_errors off in production.
+php/error-display	CWE-209	warning	PATTERN	499	app/Http/Controllers/Cwe209/FP/Case04Controller.php	22	21	22	50	PHP errors are displayed to the user; turn display_errors off in production.
+php/error-display	CWE-209	warning	PATTERN	563	app/Http/Controllers/Cwe209/FP/Case05Controller.php	22	21	22	55	PHP errors are displayed to the user; turn display_errors off in production.
+php/error-display	CWE-209	warning	PATTERN	880	app/Http/Controllers/Cwe209/TP/Case01Controller.php	22	21	22	50	PHP errors are displayed to the user; turn display_errors off in production.
+php/error-display	CWE-209	warning	PATTERN	940	app/Http/Controllers/Cwe209/TP/Case02Controller.php	22	21	22	51	PHP errors are displayed to the user; turn display_errors off in production.
+php/error-display	CWE-209	warning	PATTERN	1000	app/Http/Controllers/Cwe209/TP/Case03Controller.php	22	21	22	51	PHP errors are displayed to the user; turn display_errors off in production.
+php/error-display	CWE-209	warning	PATTERN	1061	app/Http/Controllers/Cwe209/TP/Case04Controller.php	22	21	22	48	PHP errors are displayed to the user; turn display_errors off in production.
+php/error-display	CWE-209	warning	PATTERN	1121	app/Http/Controllers/Cwe209/TP/Case05Controller.php	22	21	22	55	PHP errors are displayed to the user; turn display_errors off in production.
+php/laravel-debug-enabled	CWE-489	warning	PATTERN	280	app/Http/Controllers/Cwe209/FN/Case05Controller.php	22	9	22	37	Laravel debug mode (APP_DEBUG / app.debug) is set to true in code; error pages will expose configuration and secrets. Keep it false in production.
+php/unsafe-deserialization	CWE-502	error	TAINT	1496	app/Http/Controllers/Cwe502/FP/Case01Controller.php	22	9	22	87	Unsafe deserialization depends on a user-provided value.
+php/unsafe-deserialization	CWE-502	error	TAINT	1618	app/Http/Controllers/Cwe502/FP/Case02Controller.php	27	9	27	39	Unsafe deserialization depends on a user-provided value.
+php/unsafe-deserialization	CWE-502	error	TAINT	1670	app/Http/Controllers/Cwe502/FP/Case03Controller.php	22	9	22	107	Unsafe deserialization depends on a user-provided value.
+php/unsafe-deserialization	CWE-502	error	TAINT	1765	app/Http/Controllers/Cwe502/FP/Case04Controller.php	25	9	25	57	Unsafe deserialization depends on a user-provided value.
+php/unsafe-deserialization	CWE-502	error	TAINT	1819	app/Http/Controllers/Cwe502/FP/Case05Controller.php	22	9	22	96	Unsafe deserialization depends on a user-provided value.
+php/unsafe-deserialization	CWE-502	error	TAINT	1827	app/Http/Controllers/Cwe502/FP/Case05Controller.php	23	9	23	39	Unsafe deserialization depends on a user-provided value.
+php/unsafe-deserialization	CWE-502	error	TAINT	2181	app/Http/Controllers/Cwe502/TP/Case01Controller.php	23	9	23	39	Unsafe deserialization depends on a user-provided value.
+php/unsafe-deserialization	CWE-502	error	TAINT	2239	app/Http/Controllers/Cwe502/TP/Case02Controller.php	23	9	23	39	Unsafe deserialization depends on a user-provided value.
+php/unsafe-deserialization	CWE-502	error	TAINT	2301	app/Http/Controllers/Cwe502/TP/Case03Controller.php	23	9	23	39	Unsafe deserialization depends on a user-provided value.
+php/unsafe-deserialization	CWE-502	error	TAINT	2416	app/Http/Controllers/Cwe502/TP/Case05Controller.php	23	9	23	39	Unsafe deserialization depends on a user-provided value.
+php/xss	CWE-079	error	TAINT	112	app/Http/Controllers/Cwe209/FN/Case02Controller.php	25	13	26	55	Cross-site scripting vulnerability due to a user-provided value.
