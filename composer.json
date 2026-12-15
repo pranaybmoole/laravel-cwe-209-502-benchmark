@@ -1,0 +1,23 @@
+{
+  "name": "synthetic/laravel-cwe-209-502-benchmark",
+  "description": "40 labeled Laravel security regression fixtures for CWE-209 and CWE-502",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": "^8.4.1",
+    "laravel/framework": "12.74.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/",
+      "Database\\Seeders\\": "database/seeders/"
+    }
+  },
+  "config": {
+    "allow-plugins": false,
+    "sort-packages": true
+  },
+  "scripts": {
+    "bench:verify": "@php tools/verify.php"
+  }
+}
